@@ -1,0 +1,95 @@
+/* Footer Styling */
+footer {
+    background-color: #212529;
+    color: #ffffff;
+    margin-top: 5rem;
+    padding: 2rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+footer h5 {
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;
+}
+
+footer p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #b0b0b0;
+}
+
+footer ul li {
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffc107;
+}
+
+footer .social-links a {
+    font-size: 0.95rem;
+    margin-right: 1rem;
+}
+
+footer .social-links a:hover {
+    opacity: 0.8;
+}
+
+footer .text-muted {
+    color: #b0b0b0 !important;
+}
+
+footer hr {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    footer {
+        padding: 2rem 0;
+    }
+
+    footer h5 {
+        margin-top: 1.5rem;
+    }
+
+    footer .col-md-6 {
+        text-align: center;
+    }
+
+    footer ul.d-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer ul.d-flex li {
+        margin-bottom: 0.5rem;
+    }
+}
+
+footer .list-unstyled a {
+    font-weight: 500;
+}
+
+footer strong {
+    color: #ffffff;
+}
+
+footer a[href^="mailto:"],
+footer a[href^="tel:"] {
+    color: #ffc107;
+    font-weight: 500;
+}
+
+footer a[href^="mailto:"]:hover,
+footer a[href^="tel:"]:hover {
+    color: #ffdb58;
+    text-decoration: underline;
+}
